@@ -1,0 +1,15 @@
+C:\Users\HP\Desktop\exam2.05.26\obj\Debug\net10.0\exam2.05.26.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\Desktop\exam2.05.26\obj\Debug\net10.0\exam2.05.26.AssemblyInfoInputs.cache
+C:\Users\HP\Desktop\exam2.05.26\obj\Debug\net10.0\exam2.05.26.AssemblyInfo.cs
+C:\Users\HP\Desktop\exam2.05.26\obj\Debug\net10.0\exam2.05.26.csproj.CoreCompileInputs.cache
+C:\Users\HP\Desktop\exam2.05.26\obj\Debug\net10.0\exam2.05.26.sourcelink.json
+C:\Users\HP\Desktop\exam2.05.26\bin\Debug\net10.0\exam2.05.26.exe
+C:\Users\HP\Desktop\exam2.05.26\bin\Debug\net10.0\exam2.05.26.deps.json
+C:\Users\HP\Desktop\exam2.05.26\bin\Debug\net10.0\exam2.05.26.runtimeconfig.json
+C:\Users\HP\Desktop\exam2.05.26\bin\Debug\net10.0\exam2.05.26.dll
+C:\Users\HP\Desktop\exam2.05.26\bin\Debug\net10.0\exam2.05.26.pdb
+C:\Users\HP\Desktop\exam2.05.26\obj\Debug\net10.0\exam2.05.26.dll
+C:\Users\HP\Desktop\exam2.05.26\obj\Debug\net10.0\refint\exam2.05.26.dll
+C:\Users\HP\Desktop\exam2.05.26\obj\Debug\net10.0\exam2.05.26.pdb
+C:\Users\HP\Desktop\exam2.05.26\obj\Debug\net10.0\exam2.05.26.genruntimeconfig.cache
+C:\Users\HP\Desktop\exam2.05.26\obj\Debug\net10.0\ref\exam2.05.26.dll
